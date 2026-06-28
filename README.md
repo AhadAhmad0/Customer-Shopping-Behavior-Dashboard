@@ -1,19 +1,39 @@
-Customer Shopping Behavior Analysis
-An end-to-end data analytics project analyzing 3,900 retail transactions to uncover customer spending patterns, product preferences, and loyalty behavior — spanning Python, SQL, and Power BI.
-Problem Statement
-A retail company needed to understand what drives purchases and repeat buying across demographics, product categories, and sales channels. The core question: how can consumer data be used to improve engagement and optimize marketing strategy?
-What Was Built
+# 🛍️ Customer Shopping Behavior Analysis
 
-Python (Pandas): Cleaned raw data — imputed 37 missing review ratings using category-level medians, engineered age_group and purchase_frequency_days features, removed redundant promo_code_used column, and loaded the cleaned dataset into PostgreSQL.
-SQL (PostgreSQL): Wrote 10 business queries covering revenue by gender, customer segmentation (New/Returning/Loyal), discount dependency by product, subscription impact, shipping type comparison, and top products per category.
-Power BI: Built an interactive dashboard with slicers for gender, subscription status, category, and shipping type — visualizing revenue by age group, category-level sales, and subscription split.
+An end-to-end data analytics project analyzing 3,900 retail transactions to uncover customer spending patterns, segment behavior, and revenue drivers using Python, PostgreSQL, and Power BI.
 
-Key Insights
+---
 
-Male customers generated 2× the revenue of female customers despite similar average spend — driven by volume.
-80% of customers qualify as "Loyal" (>10 previous purchases), yet only 27% are subscribed — a clear retention gap.
-Express shipping users spend ~3.5% more on average than Standard users.
-Hat, Sneakers, and Coat have the highest discount dependency (~49–50%), signaling margin risk.
+## 📊 Dashboard Preview
 
-Business Impact (Hypothetical)
-Targeting the 73% non-subscribed loyal customers with a subscription incentive campaign could realistically increase subscription revenue by 30–40%, while reducing reliance on discounts for high-dependency products could recover 5–8% gross margin.
+<img width="1419" height="809" alt="Customer_Shopping_Behavior_Analysis" src="https://github.com/user-attachments/assets/3a7e2c82-b944-4003-af67-0848d28dc42f" />
+
+
+---
+
+## 🔍 Key Insights
+
+- **Male customers generate 2x more revenue** ($157,890 vs $75,191) despite both genders having similar average purchase amounts — indicating a volume difference, not spending power
+- **73% of customers are unsubscribed**, yet subscribers and non-subscribers spend nearly the same ($59.49 vs $59.87 avg) — subscriptions aren't driving higher spend, suggesting the loyalty program needs restructuring
+- **80% of customers are Loyal** (11+ purchases), meaning retention is strong but new customer acquisition is critically weak — only 83 new customers in the dataset
+- **Young Adults contribute the highest revenue** ($62,143), making them the primary target demographic
+- **Express shipping users spend $2 more on average** than Standard — a signal that higher-intent buyers prefer faster delivery
+- **Hat, Sneakers, and Coat** have ~50% discount dependency — these products may be unsellable at full price
+
+## 🛠️ Tech Stack
+
+Python · PostgreSQL · Power BI · Pandas · SQLAlchemy
+
+## 📁 Repository Structure
+
+```
+├── Customer_Shopping_Behaviour_Analysis.ipynb   # Data cleaning & EDA
+├── customers.sql                                 # 10 business queries
+├── Customer_Shopping_Behavior_Analysis.pdf       # Full project report
+├── Customer_Shopping_Behavior_Analysis.png       # Power BI dashboard
+└── customer_shopping_behavior.csv                # Raw dataset
+```
+
+## 💡 Business Impact
+
+Implementing the findings — targeted acquisition campaigns for new customers, restructured subscription incentives, and discount caps on high-dependency products — could realistically improve new customer conversion by 15–20% and reduce unnecessary discount spend by 10%.
