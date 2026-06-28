@@ -1,27 +1,19 @@
-# Customer-Shopping-Behavior-Dashboard
+Customer Shopping Behavior Analysis
+An end-to-end data analytics project analyzing 3,900 retail transactions to uncover customer spending patterns, product preferences, and loyalty behavior — spanning Python, SQL, and Power BI.
+Problem Statement
+A retail company needed to understand what drives purchases and repeat buying across demographics, product categories, and sales channels. The core question: how can consumer data be used to improve engagement and optimize marketing strategy?
+What Was Built
 
-Project Overview:
+Python (Pandas): Cleaned raw data — imputed 37 missing review ratings using category-level medians, engineered age_group and purchase_frequency_days features, removed redundant promo_code_used column, and loaded the cleaned dataset into PostgreSQL.
+SQL (PostgreSQL): Wrote 10 business queries covering revenue by gender, customer segmentation (New/Returning/Loyal), discount dependency by product, subscription impact, shipping type comparison, and top products per category.
+Power BI: Built an interactive dashboard with slicers for gender, subscription status, category, and shipping type — visualizing revenue by age group, category-level sales, and subscription split.
 
-This project focuses on analyzing customer shopping behavior using transactional data from 3,900 purchases across different product categories. The main objective of the project is to understand customer purchasing patterns, spending behavior, product preferences, and subscription trends. By analyzing these factors, businesses can make better strategic decisions related to marketing, product placement, and customer retention.
+Key Insights
 
-The project follows a complete data analytics workflow, including data cleaning, exploratory data analysis, database integration, SQL-based business analysis, and interactive visualization through Power BI.
+Male customers generated 2× the revenue of female customers despite similar average spend — driven by volume.
+80% of customers qualify as "Loyal" (>10 previous purchases), yet only 27% are subscribed — a clear retention gap.
+Express shipping users spend ~3.5% more on average than Standard users.
+Hat, Sneakers, and Coat have the highest discount dependency (~49–50%), signaling margin risk.
 
-Dataset Description:
-
-The dataset contains 18 columns that capture customer demographics, purchase details, and shopping behavior. Important features include Age, Gender, Location, Subscription Status, Item Purchased, Category, Purchase Amount, Season, Size, Color, Discount Applied, Previous Purchases, Purchase Frequency, Review Rating, and Shipping Type.
-
-During preprocessing, 37 missing values were identified in the Review Rating column and handled using median imputation based on product categories to maintain data consistency.
-
-Data Processing and Analysis:
-
-Data cleaning and preprocessing were performed using Python and the pandas library. The dataset was explored using summary statistics and structural checks. Column names were standardized, new features such as age groups and purchase frequency metrics were created, and redundant variables were removed.
-
-After cleaning, the dataset was stored in MySQL, where SQL queries were used to answer key business questions. The analysis included revenue comparison by gender, identifying high-spending discount users, determining top-rated products, comparing shipping types, analyzing subscription behavior, and segmenting customers into New, Returning, and Loyal groups.
-
-Power BI Dashboard:
-
-An interactive Power BI dashboard was developed to visualize insights from the analysis. The dashboard presents key metrics such as revenue by demographics, product performance, customer segmentation, subscription trends, and discount impact. Interactive filters allow users to explore data dynamically and identify patterns easily.
-
-Business Impact:
-
-The insights generated from this project help businesses improve customer targeting, subscription strategies, product marketing, and loyalty programs, ultimately supporting data-driven decision making.
+Business Impact (Hypothetical)
+Targeting the 73% non-subscribed loyal customers with a subscription incentive campaign could realistically increase subscription revenue by 30–40%, while reducing reliance on discounts for high-dependency products could recover 5–8% gross margin.
